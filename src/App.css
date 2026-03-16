@@ -1,0 +1,75 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e1e1e;
+  padding: 16px;
+}
+
+.calculator {
+  width: 320px;
+  background: #2d2d2d;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.history {
+  margin-top: 14px;
+  background: #232323;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #f2f2f2;
+  margin-bottom: 8px;
+}
+
+.history-clear {
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  background: #555;
+  color: #fff;
+}
+
+.history-empty {
+  margin: 0;
+  color: #b7b7b7;
+  font-size: 0.9rem;
+}
+
+.history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 140px;
+  overflow-y: auto;
+}
+
+.history-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #f2f2f2;
+  font-size: 0.9rem;
+  padding: 4px 0;
+  border-top: 1px solid #3b3b3b;
+}
+
+.history-list li:first-child {
+  border-top: none;
+}

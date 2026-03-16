@@ -1,0 +1,27 @@
+.calc-button {
+  flex: 1;
+  padding: 18px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  background: #4a4a4a;
+  transition: 0.2s;
+}
+
+.calc-button:hover {
+  opacity: 0.9;
+}
+
+.calc-button.operator {
+  background: #ff9500;
+}
+
+.calc-button.action {
+  background: #666;
+}
+
+.calc-button.equal {
+  background: #1e90ff;
+}
